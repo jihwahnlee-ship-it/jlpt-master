@@ -1,0 +1,24 @@
+{
+  "id": "/jlpt-master/",
+  "name": "JLPT N5~N1 마스터 (5파트 완전판)",
+  "short_name": "JLPT마스터",
+  "description": "aobosikai 코퍼스 + JLPT N5~N1 문법·어휘·한자·청해·독해 5파트 누적 회독 앱",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#18191A",
+  "theme_color": "#18191A",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
